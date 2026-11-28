@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "omilaser",
+  "name": "OmiLaser",
+  "kind": "plugin",
+  "version": "0.51.0",
+  "licence": "MIT",
+  "min_app_version": "0.51.0",
+  "summary": "Laser cutting and engraving: grid plates, finger-joint boxes and laminated gears cut from sheet, kerf and fit test pieces, engraving jigs, and layouts LightBurn opens with the layers set.",
+  "category": "generators",
+  "tags": [
+    "laser",
+    "lightburn",
+    "laser-cutting",
+    "engraving",
+    "finger-joint",
+    "kerf"
+  ],
+  "permissions": [],
+  "files": [
+    {
+      "asset": "omilaser-0.51.0.zip",
+      "role": "package"
+    }
+  ]
+}
